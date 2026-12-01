@@ -2,7 +2,7 @@
 
 *Your week at a glance · about 10 hours · both tracks*
 
-Two live sessions of 60 minutes (**Tuesday and Thursday**), a self-paced lab and build around them, and a separate
+Week 2 is Tools & Agents (Tue 2026-11-24 to Fri 2026-11-27). Two live sessions of 60 minutes (**Tuesday and Thursday**), a self-paced lab and build around them, and a separate
 **Friday showcase** day where you show your build and pitch your capstone. Your build and canvas are due on
 **Friday [time]** [VERIFY the time], before the showcase starts. Exact times are in Discord: where you see [time],
 that is where it goes.
@@ -45,7 +45,7 @@ for four learners and never more than an hour [VERIFY the length].
   - Builder: a repo link (no keys in it) or a zip: three tools, strict schemas, validated inputs, a refund that waits for a human "yes", a step limit and a log, useful errors, five scripted test conversations (one where the human says no, one where a tool fails), and a short README. [where to submit]
   - Operator: your workspace folder and a one-page write-up (tools and apps used, read or write, where a human approves, what it refuses to do). Apps connected read-only, one subagent with one job, one real run with its output. No passwords or tokens in any file. [where to submit]
 - [ ] **By Day 4 (Fri [time]) [VERIFY the time]:** capstone canvas submitted with the build (as far as you can: a Role row is enough). [where to submit]
-- [ ] **Day 4 (Fri), [date], [time]:** attend the showcase. Show your build for 3 minutes (be ready to explain every tool, guard and line), pitch your canvas (3 minutes), answer a question, and ask each classmate one
+- [ ] **Day 4 (Fri 11-27), [time]:** attend the showcase. Show your build for 3 minutes (be ready to explain every tool, guard and line), pitch your canvas (3 minutes), answer a question, and ask each classmate one
 - [ ] **After the showcase:** revise your canvas with the pitch feedback (one page) before Week 3 [VERIFY the date and where to post]
 
 ## Capstone milestone
@@ -76,3 +76,5 @@ The pitch is not graded alone. It starts your capstone, which is graded at demo 
 - Canvas feels too big? Pitch from the Role row only: one job you could check in two minutes.
 - Short on time? Do the lab and the pitch first; the stretch can wait.
 - Remember: AI can help you write code, but you must be able to explain every line.
+
+*Dates this week: Tuesday 24 November to Friday 27 November. VERIFY: holidays for the cohort's location (Thursday 26 November is US Thanksgiving; the cohort is likely in the Philippines, where it is not a holiday). A public holiday can move a live session or a deadline.*
