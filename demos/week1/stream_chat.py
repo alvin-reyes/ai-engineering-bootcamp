@@ -62,6 +62,8 @@ def responder(kw, call_no):
                            f"The user asked {len(asked)} questions so far"],
             "open_questions": ["How do I choose max_tokens for long answers?"],
         }
+        if kw["max_tokens"] < 60:  # lab step 3: a tiny max_tokens cuts the JSON off mid-object
+            return reply(text(json.dumps(data)[:30]), stop="max_tokens")
         return reply(text(json.dumps(data)))
     low = last.lower()
     if "first question" in low:
